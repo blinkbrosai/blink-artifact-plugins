@@ -5,7 +5,7 @@
 ## blink-artifact
 
 - Connects Claude Code to the blink artifact MCP server — no `claude mcp add` needed.
-- Shows the artifact you are working on under the prompt as a clickable `⧉ <title>` link.
+- Shows `⧉ Blink Artifacts (N)` under the prompt for the artifacts of this session; press it to open a pane that lists them, opens one in the browser or copies its link.
 
 ### Install
 

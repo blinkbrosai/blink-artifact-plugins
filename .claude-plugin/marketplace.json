@@ -6,7 +6,7 @@
     {
       "name": "blink-artifact",
       "source": "./plugins/blink-artifact",
-      "description": "blink artifact MCP server and a clickable status link for the artifact you are working on."
+      "description": "blink artifact MCP server and a pane listing the artifacts of this session."
     },
     {
       "name": "blink-connectors",

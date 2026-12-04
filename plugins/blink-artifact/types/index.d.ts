@@ -1,7 +1,7 @@
-export type Current = { id: string; title: string; url?: string } | null
+export type Item = { id: string; title: string; url?: string; type?: string; at: number }
 
 declare module 'claude-code' {
   interface PluginState {
-    'blink-artifact': { current: Current }
+    'blink-artifact': { items: Shaped<Item[]> }
   }
 }

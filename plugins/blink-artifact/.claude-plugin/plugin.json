@@ -1,7 +1,7 @@
 {
   "name": "blink-artifact",
-  "version": "1.1.0",
-  "description": "Publish and live-edit artifacts with blink artifact over MCP; shows the artifact you are working on under the prompt as a link.",
+  "version": "1.2.0",
+  "description": "Publish and live-edit artifacts with blink artifact over MCP; shows this session's artifacts under the prompt and lists them in a pane.",
   "author": { "name": "blinkbros" },
   "homepage": "https://artifact.blinkbrosai.com",
   "types": "./types/index.d.ts",
