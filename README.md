@@ -4,6 +4,8 @@
 
 ## blink-artifact
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blinkbrosai-blink-artifact-plugins-4cf73fd2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blinkbrosai-blink-artifact-plugins-4cf73fd2)
+
 - Connects Claude Code to the blink artifact MCP server — no `claude mcp add` needed.
 - Shows `⧉ Blink Artifacts (N)` under the prompt for the artifacts of this session; press it to open a pane that lists them, opens one in the browser or copies its link.
 
